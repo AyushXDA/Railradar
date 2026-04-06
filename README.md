@@ -50,23 +50,3 @@ The dashboard will be available at `http://localhost:5173`.
 
 ---
 
-## 🎤 Interview Explanation Guide
-
-When explaining this project in an interview, focus on these key architectural decisions:
-
-### 1. Data Modeling
-- "I chose **MongoDB** because train data (positions, schedules, status) is often semi-structured. MongoDB's document model allows for flexible schemas, making it easy to store varying levels of detail for different train types."
-
-### 2. Backend Architecture
-- "The backend is built with **FastAPI**, which provides high performance and automatic OpenAPI (Swagger) documentation. I used **Motor** for asynchronous database operations to ensure the API remains responsive even under load."
-- "I implemented a modular structure with separate **Routers** for endpoints, **Schemas** for data validation (Pydantic), and **Database** configuration."
-
-### 3. Frontend Visualization
-- "For the map, I used **React-Leaflet**. Each train marker is a custom SVG component that renders based on the train's category (Express, Superfast, etc.)."
-- "I implemented a side-panel for details to keep the map area clean and focused on visualization."
-
-### 4. Data Extraction Logic
-- "The project involved transforming a large dataset of extracted train positions into a normalized format. I wrote a Python script to clean the raw data, handle missing coordinates, and seed the MongoDB collection."
-
-### 5. Challenges Faced
-- "One interesting challenge was handling the visualization of thousands of markers. I optimized this by serving a lightweight 'brief' version of the train data for the map markers and only fetching full details when a specific train is clicked."
