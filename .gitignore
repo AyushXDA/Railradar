@@ -1,0 +1,36 @@
+# Environments
+.venv/
+env/
+venv/
+ENV/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Node
+node_modules/
+dist/
+.eslintcache
+
+# Project Specific
+api.railradar.in/
+railradar.in/
+_DataURI/
+*.tile.openstreetmap.org/
+fonts.googleapis.com/
+googleads.g.doubleclick.net/
+overbridgenet.com/
+www.google-analytics.com/
+www.google.co.in/
+www.google.com/
+www.googletagmanager.com/
+
+# Data
+backend/data/trains_data.json
+
+# OS
+.DS_Store
+Thumbs.db
