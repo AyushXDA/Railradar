@@ -1,8 +1,8 @@
-# Railway Live Tracking Dashboard
+# RailRadaar
 
 A full-stack railway live tracking dashboard built with **React.js**, **FastAPI**, and **MongoDB**. This project visualizes real-time (mocked) train positions across India on an interactive map.
 
-## 🚀 Features
+## Features
 - **Interactive Map**: Real-time visualization of train markers using Leaflet.
 - **Train Details**: Click any marker to view detailed information (train number, name, current/next station, etc.).
 - **Live Search**: Search for trains by name or number.
@@ -10,12 +10,12 @@ A full-stack railway live tracking dashboard built with **React.js**, **FastAPI*
 - **RESTful API**: Clean FastAPI backend serving train data from MongoDB with API fallback.
 - **Responsive UI**: Modern, clean dashboard layout.
 
-## 🛠️ Tech Stack
+## Tech Stack
 - **Frontend**: React.js, Leaflet, Axios, Lucide React, Vite.
 - **Backend**: Python, FastAPI, Motor (Async MongoDB driver), Pydantic.
 - **Database**: MongoDB.
 
-## 📦 Installation & Setup
+## Installation & Setup
 
 ### Prerequisites
 - Python 3.8+
