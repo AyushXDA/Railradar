@@ -1,4 +1,4 @@
-# RailRadaar
+# RailRadar
 
 A full-stack railway live tracking dashboard built with **React.js**, **FastAPI**, and **MongoDB**. This project visualizes real-time (mocked) train positions across India on an interactive map.
 
